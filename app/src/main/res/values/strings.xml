@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">Connect_Message</string>
+    <string name="status_idle">Status: Idle</string>
+    <string name="type_message">Type message...</string>
+    <string name="broadcast">Broadcast</string>
+    <string name="permissions_denied_app_cannot_function">Permissions denied. App cannot function.</string>
+    <string name="status">"Status: "</string>
+</resources>
